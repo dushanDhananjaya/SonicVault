@@ -83,11 +83,13 @@ python -m pip install -U psutil truststore "yt-dlp[default]"
 
 ### 6. Install FFmpeg
 
+```bash
+winget install --id Gyan.FFmpeg.Shared -e
+```
+
 Download FFmpeg from:
 
 https://ffmpeg.org/download.html
-
-Make sure FFmpeg is added to your system PATH.
 
 ### 7. Verify installations
 
@@ -160,6 +162,3 @@ See the [LICENSE](LICENSE) file for details.
 - [psutil](https://github.com/giampaolo/psutil)
 - [truststore](https://github.com/sethmlarson/truststore)
 
----
-
-**Made with ❤️ using Python**
