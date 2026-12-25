@@ -1,9 +1,9 @@
 
-# SonicFetch 🎵
+# SonicVault 🎵
 
 **A Python-powered YouTube Audio Downloader**
 
-SonicFetch is a simple Python-based audio downloader powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpeg.org/). It allows users to download audio from YouTube videos and convert it into MP3 format with selectable audio quality.
+SonicVault is a simple Python-based audio downloader powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpeg.org/). It allows users to download audio from YouTube videos and convert it into MP3 format with selectable audio quality.
 
 ## ✨ Features
 
@@ -34,7 +34,7 @@ SonicFetch is a simple Python-based audio downloader powered by [yt-dlp](https:/
 
 ## 📋 Requirements
 
-Before running SonicFetch, make sure you have installed:
+Before running SonicVault, make sure you have installed:
 
 - Python 3.10 or later
 - Node.js 22 or later
@@ -46,13 +46,13 @@ Before running SonicFetch, make sure you have installed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SonicFetch.git
+git clone https://github.com/dushanDhananjaya/SonicVault.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd SonicFetch
+cd SonicVault
 ```
 
 ### 3. Create a virtual environment
@@ -99,7 +99,7 @@ ffmpeg -version
 
 ## ▶️ Usage
 
-Run SonicFetch using:
+Run SonicVault using:
 
 ```bash
 python youtube_downloader.py
@@ -140,12 +140,12 @@ YouTube_Downloads/
 
 ## ⚠️ Disclaimer
 
-SonicFetch is an independent personal project intended for educational and personal use.
+SonicVault is an independent personal project intended for educational and personal use.
 
 - Respect YouTube's Terms of Service.
 - Only download content you have permission to download.
 - Respect copyright laws and content creators' rights.
-- SonicFetch does not host or distribute downloaded content.
+- SonicVault does not host or distribute downloaded content.
 
 ## 📜 License
 
