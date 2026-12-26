@@ -1,15 +1,21 @@
 
 from config import APP_NAME, DOWNLOAD_FOLDER
-from core.downloader import download_audio, select_quality
+from core.downloader import (
+    download_audio,
+    select_format,
+    select_quality,
+)
 
 
 def print_header():
+
     print("\n" + "=" * 55)
     print(f"{APP_NAME:^55}")
     print("=" * 55)
 
 
 def download_single_video():
+
     print_header()
 
     url = input("\nPaste YouTube URL: ").strip()
@@ -18,9 +24,11 @@ def download_single_video():
         print("Invalid URL.")
         return
 
+    audio_format = select_format()
+
     quality = select_quality()
 
-    download_audio(url, quality)
+    download_audio(url, audio_format, quality)
 
 
 def run_menu():
@@ -29,7 +37,7 @@ def run_menu():
 
         print_header()
 
-        print("1. Download a video")
+        print("1. Download a Audio")
         print("2. Exit")
 
         choice = input("\nSelect option (1-2): ").strip()
@@ -40,7 +48,7 @@ def run_menu():
 
         elif choice == "2":
 
-            print("\nExiting YouTube MP3 Downloader...")
+            print("\nExiting YouTube Downloader...")
             break
 
         else:
