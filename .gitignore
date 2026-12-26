@@ -222,3 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 *.mp3
+
+YouTube_Downloads/*
+!YouTube_Downloads/.gitkeep
